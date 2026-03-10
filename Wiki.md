@@ -35,15 +35,26 @@
 
 ## 2. Настройка приложения
 
-### Модель Whisper
+### Движок
+
+Две разных библиотеки для распознавания речи, рекомендую попробовать обе и выбрать понравившуюся
+
+### Модель
 
 Выберите размер модели распознавания речи. Чем больше модель - тем точнее
 результат, но выше нагрузка на ПК
+
+#### Whisper
 
 > **Рекомендация:** не используйте модели **medium** и **large** без
 > необходимости: они требуют много оперативной памяти и при длинных аудио могут
 > сильно тормозить или падать. Для большинства записей достаточно **base** или
 > **small**
+
+#### Vosk
+
+> Для скачивания модели нажмите на кнопку "Скачать модели". Рекомендую скачивать модели типа "small".
+> После загрузки выберете в меню нужную вам модель. Примечание: язык модели и язык в параметрах должен совпадать
 
 ### Формы рта
 
@@ -154,12 +165,24 @@ To verify: open **cmd**, type `python --version` and press Enter. You should see
    - The application window will open.
 
 ## 2. Application settings
+### Engine
 
-### Whisper model
+There are two different libraries for speech recognition. I recommend trying both and choosing the one you like best
 
-Choose the speech recognition model size. Larger models give more accurate results but use more resources.
+### Model
 
-> **Recommendation:** avoid **medium** and **large** models unless needed: they use a lot of RAM and may run slowly or crash on long audio. **base** or **small** is enough for most recordings.
+Select the size of the speech recognition model. The larger the model, the more accurate the result, but the higher the load on the PC
+
+#### Whisper
+
+> **Recommendation:** do not use **medium** and **large** models unless
+> necessary: they require a lot of RAM and can slow down or crash when processing long audio files.
+> For most recordings, **base** or **small** is sufficient.
+
+#### Vosk
+
+> To download a model, click on the “Download models” button. I recommend downloading “small” models.
+> After downloading, select the model you need from the menu. Note: the model language and the language in the settings must match
 
 ### Mouth shapes
 
